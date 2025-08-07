@@ -13,7 +13,7 @@ const app = express();
 // ✅ Allowed origins for dev + production
 const allowedOrigins = [
   'http://localhost:3000',
-  'https://nexusinftech.com', // your real frontend domain (fix typo from `.it.com`)
+  'https://nexusinftech.it.com', // your real frontend domain (fix typo from `.it.com`)
 ];
 
 // ✅ Updated CORS config
