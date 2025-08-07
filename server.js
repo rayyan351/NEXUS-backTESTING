@@ -33,6 +33,9 @@ app.use(express.json());
 // Routes
 app.use('/api/contact', contactRoutes);
 app.use('/api/admin', adminRoutes);
+// add near your other routes
+app.get('/health', (_req, res) => res.status(200).send('ok'));
+
 
 // MongoDB Connection
 const PORT = process.env.PORT || 5000;
